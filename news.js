@@ -1,7 +1,7 @@
 /* 게임그래픽전공 공지 게시판에서 자동 수집한 제목 목록
    출처: https://www.tu.ac.kr/gart/sub05_01.do
    수집 스크립트: scrape-news.js  (갱신하려면  node scrape-news.js  재실행)
-   총 15건 */
+   총 14건 */
 window.NEWS_URL = "https://www.tu.ac.kr/gart/sub05_01.do";
 window.NEWS = [
   {
@@ -10,13 +10,6 @@ window.NEWS = [
     "name": "정다연",
     "notice": true,
     "href": "https://www.tu.ac.kr/gart/?mode=view&articleNo=430986&article.offset=0&articleLimit=10"
-  },
-  {
-    "title": "GAME GRAPHIC NEXT 2027 개최 안내 「우리 학과, 우리가 디자인한다」",
-    "date": "2026-12-04",
-    "name": "정다연",
-    "notice": true,
-    "href": "https://www.tu.ac.kr/gart/?mode=view&articleNo=430781&article.offset=0&articleLimit=10"
   },
   {
     "title": "2027-1학기 국가장학금 1차 신청기간 안내(2026. 11 . 24. (화) 9:00 ~)",
@@ -38,6 +31,13 @@ window.NEWS = [
     "name": "정다연",
     "notice": true,
     "href": "https://www.tu.ac.kr/gart/?mode=view&articleNo=424251&article.offset=0&articleLimit=10"
+  },
+  {
+    "title": "GAME GRAPHIC NEXT 2027 개최 안내 「우리 학과, 우리가 디자인한다」",
+    "date": "2026-12-04",
+    "name": "정다연",
+    "notice": false,
+    "href": "https://www.tu.ac.kr/gart/?mode=view&articleNo=430781&article.offset=0&articleLimit=10"
   },
   {
     "title": "12월 학과 행사 · 장학 안내",
@@ -101,12 +101,5 @@ window.NEWS = [
     "name": "정다연",
     "notice": false,
     "href": "https://www.tu.ac.kr/gart/?mode=view&articleNo=426134&article.offset=0&articleLimit=10"
-  },
-  {
-    "title": "제4회 TU 게임챌린지 본선 심사 결과 공고",
-    "date": "2026-09-18",
-    "name": "정다연",
-    "notice": false,
-    "href": "https://www.tu.ac.kr/gart/?mode=view&articleNo=425762&article.offset=0&articleLimit=10"
   }
 ];
